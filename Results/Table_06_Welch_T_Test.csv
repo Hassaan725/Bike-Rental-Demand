@@ -1,0 +1,2 @@
+"estimate","estimate1","estimate2","statistic","p.value","parameter","conf.low","conf.high","method","alternative"
+254.651168831168,4584.82,4330.16883116883,1.60137206869679,0.110057378270171,413.935782792956,-57.9374808717074,567.239818534044,"Welch Two Sample t-test","two.sided"
